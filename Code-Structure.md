@@ -3,7 +3,7 @@
 No business logic should be placed here.  
 Just invokes functions from services layer and handles endpoint logic
 
-### service
+### services
 Coordinates utils function execution
 
 ### utils 
