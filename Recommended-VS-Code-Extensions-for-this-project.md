@@ -1,4 +1,5 @@
 * Code Spell Checker
+* Project Manager
 * dotENV
 * ESLint
 * JestRunner
